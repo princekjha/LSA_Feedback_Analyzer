@@ -1,0 +1,13 @@
+transformers
+huggingface_hub
+bertopic
+torch
+accelerate
+nltk
+seaborn
+umap-learn
+openpyxl
+pandas
+scikit-learn
+matplotlib
+streamlit
